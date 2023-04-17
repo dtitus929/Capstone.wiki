@@ -1,4 +1,5 @@
- ## Features:
+
+## Features:
 * Sign up to generate new users.
 * Login for user authentication.
 * Tasks with full create, read, update and delete functionality.
