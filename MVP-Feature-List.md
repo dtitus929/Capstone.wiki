@@ -1,35 +1,33 @@
-NotInsta, a social media app, is a website for users to share pictures/posts, see other users posts, and interact with the community by liking and commenting.
+This to-do app, is a website for users to post tasks, prioritize those tasks, mark tasks as completed, and add the tasks to lists for organizing tasks by type.
 
 ## 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
 * Users can use a demo login to try the site.
-* Users can't use certain features without logging in (like posting and commenting).
-* Logged in users are directed to their home feed where posts made by other users are shown. 
-* Logged out users are directed to a splash page asking them to login again.
+* Users can not access the site unless they login via the login splash page.
+* Logged in users are directed to their home dashboard where they can post, view, edit and delete tasks and lists. 
+* Logged out users are directed to the splash page asking them to login again.
 
-## 2. Hosting on Heroku
+## 2. Tasks
+* Users can create tasks. 
+* Users can edit and delete tasks.
+* Users can add a description, due date, and prioritize tasks.
+* Users can mark tasks as completed.
 
-## 3. Posts
-* Logged in users can submit posts with pictures. 
-* Logged in users can edit and delete their own posts.
-* All users can view other users' posts.
-
-## 4. Comments
-* Logged in users can post comments on posts. 
-* Logged in users can edit and delete their own comments.
-* All users can view the comments on a post
+## 3. Lists
+* Users can create lists.
+* Users can edit and delete lists.
+* Users can add tasks to lists.
 
 # Future Features
-## 5. Following
-* Logged in users can follow and unfollow other users.
-* Logged in users can view their followers and who they follow.
+## 4. List summary
+* Users can view summaries of the number of tasks and number of tasks completed.
 
-## 6. Likes
-* Logged in users can like and unlike posts
+## 5. Search
+* Users can search for tasks by name, date, completed, not completed.
 
 # Bonus Features
-## 7. AWS Implementation
-* When submitting a post, logged in users can upload image files of approved file extensions.
+## 6. Favorite Links
+* Users can save links to their frequently visited websites.
 
-## 8. Search
-* Logged in users can search other user's profiles and view them.
+## 7. Inspirational Quotes
+* Users can choose to see inspirational quotes in their dashboard.
