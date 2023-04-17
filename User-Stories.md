@@ -57,3 +57,30 @@
 * As a logged in user, I want to be able to delete my Tasks by clicking the Task.
   * When I'm on the `/list/list:id/task:id` page:
     * I can click a "Delete" button to permanently delete the Task I have selected.
+
+## Lists
+
+### Creating Lists
+
+* As a logged in user, I want to be able to easily add a new List within my dashboard.
+  * When I'm on my dashboard page:
+    * I can click an "add" button that shows a form to name the list and add it as a list on my dashboard.
+
+### Viewing Lists
+
+* As a logged in user, I want to be able to view all of my Lists on the side of my dashboard.
+  * When I'm on my dashboard `/list/:id` page:
+    * I can see all of my lists and click them to view that lists Tasks.
+
+### Updating Lists
+
+* As a logged in user, I want to be able to edit a List by clicking a button next to its name on the side of my dashboard.
+  * When I see the popup form after clicking the List edit button:
+    * I can change the name of the list.
+
+### Deleting Lists
+
+* As a logged in user, I want to be able to delete a List by clicking a button next to its name on the side of my dashboard.
+  * When I see the popup form after clicking the List edit button:
+    * I can click a "Delete" button to permanently delete the List I have selected.
+
