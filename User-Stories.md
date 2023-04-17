@@ -50,7 +50,7 @@
 
 * As a logged in user, I want to be able to edit my Tasks by clicking the Task.
   * When I'm on the `/list/list:id/task:id` page:
-    * I can see details about the Task and update it's name, list association, priority, and due date.
+    * I can see details about the Task and update it's name, description, list association, priority, and due date.
 
 ### Deleting Tasks
 
