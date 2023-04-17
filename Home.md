@@ -1,10 +1,12 @@
-### AirBnB Clone Project
+### Remember the Milk Clone Project
 
 **Features:**
 * Sign up to generate new users.
 * Login for user authentication.
-* Property listings with full create, read, update and delete functionality.
-* Reviews with create, read and delete functionality.
+* Tasks with full create, read, update and delete functionality.
+* Lists with full create, read, update and delete functionality.
+* List Summary with read functionality.
+* Search for tasks functionality.
 * Authorization checks to ensure user ownership for update and delete operations.
 
 **Technology:**
@@ -12,8 +14,8 @@
   * React
   * Redux
 * Back-end:
-  * Express
-  * Sequelize
+  * Flask
+  * SQLAlchemy
 * Database:
   * SQLite (Development)
   * PostgreSQL (Production)
