@@ -1,13 +1,6 @@
 ## Remember the Milk Clone Project
 
-**Features:**
-* Sign up to generate new users.
-* Login for user authentication.
-* Tasks with full create, read, update and delete functionality.
-* Lists with full create, read, update and delete functionality.
-* List Summary with read functionality.
-* Search for tasks functionality.
-* Authorization checks to ensure user ownership for update and delete operations.
+This site, created as a capstone project as a student within App Academy, is a clone of the popular website that allows users to create to-do lists... so they never forget the ~~milk~~ eggs again.
 
 **Technology:**
 * Front-end:
