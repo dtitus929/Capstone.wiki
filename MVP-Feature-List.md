@@ -23,7 +23,7 @@ This to-do app, is a website for users to post tasks, prioritize those tasks, ma
 * Users can view summaries of the number of tasks and number of tasks completed.
 
 ## 5. Search
-* Users can search for tasks by name, date, completed, not completed.
+* Users can search for tasks by name, date, completed / not completed.
 
 # Bonus Features
 ## 6. Favorite Links
