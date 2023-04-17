@@ -44,7 +44,7 @@
   * When I'm on my dashboard `/list/:id` page:
     * I can view the Tasks sorted by date created, and either completed or uncompleted.
 
-* As a logged in user, I want to be able to view a specific Task and its associated prioritization and due date.
+* As a logged in user, I want to be able to view a specific Task, its description and its associated prioritization and due date.
 
 ### Updating Tasks
 
