@@ -56,7 +56,7 @@
 
 * As a logged in user, I want to be able to delete my Tasks by clicking the Task.
   * When I'm on the `/list/list:id/task:id` page:
-    * I can click a "Delete" button to permanently delete the Task I have selected.
+    * I can click a "Delete" button and be prompted to permanently delete the Task I have selected or cancel to abort deleting the Task.
 
 ## Lists
 
@@ -82,5 +82,6 @@
 
 * As a logged in user, I want to be able to delete a List by clicking a button next to its name on the side of my dashboard.
   * When I see the popup form after clicking the List edit button:
-    * I can click a "Delete" button to permanently delete the List I have selected.
+    * I can click a "Delete" button and be prompted to permanently delete the List I have selected or cancel to abort deleting the List.
+    * I am informed that upon deleting the List, all associated Tasks will be moved to my Inbox.
 
