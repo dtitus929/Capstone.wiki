@@ -19,15 +19,20 @@ This to-do app, is a website for users to post tasks, prioritize those tasks, ma
 * Users can add tasks to lists.
 
 # Future Features
-## 4. List summary
-* Users can view summaries of the number of tasks and number of tasks completed.
+## 4. Favorite Links 
+* Users can maintain URL links to often visited / favorite websites
+* Users can create Favorite Links.
+* Users can edit and delete Favorite Links.
 
-## 5. Search
-* Users can search for tasks by name, date, completed / not completed.
+## 5. Contacts
+* Users can maintain name, email, address, phone info of friends and businesses
+* Users can create Contacts.
+* Users can edit and delete Contacts.
 
 # Bonus Features
-## 6. Favorite Links
-* Users can save links to their frequently visited websites.
+
+## 6. Search
+* Users can search for tasks by name, date, completed / not completed.
 
 ## 7. Inspirational Quotes
 * Users can choose to see inspirational quotes in their dashboard.
