@@ -94,24 +94,50 @@
 
 * As a logged in user, I want to be able to easily add a new Favorite within my dashboard.
   * When I'm on my dashboard page:
-    * I can click an "add" button that shows a form to create a Favorites and add it as a list on my dashboard.
+    * I can click an "add" button that shows a form to create a Favorite and add it as a Favorite on my dashboard.
 
-### Viewing Lists
+### Viewing Favorites
 
-* As a logged in user, I want to be able to view all of my Lists on the side of my dashboard.
+* As a logged in user, I want to be able to view all of my Favorites on the side of my dashboard.
   * When I'm on my dashboard `/list/:id` page:
-    * I can see all of my lists and click them to view that lists Tasks.
+    * I can see all of my Favorites and click them to go to that website.
 
-### Updating Lists
+### Updating Favorites
 
-* As a logged in user, I want to be able to edit a List by clicking a button next to its name on the side of my dashboard.
-  * When I see the popup form after clicking the List edit button:
-    * I can change the name of the list.
+* As a logged in user, I want to be able to edit a Favorite by clicking a button next to its name on the side of my dashboard.
+  * When I see the popup form after clicking the Favorite edit button:
+    * I can change the name or URL of the Favorite.
 
-### Deleting Lists
+### Deleting Favorites
 
-* As a logged in user, I want to be able to delete a List by clicking a button next to its name on the side of my dashboard.
-  * When I see the popup form after clicking the List edit button:
-    * I can click a "Delete" button and be prompted to permanently delete the List I have selected or cancel to abort deleting the List.
-    * I am informed that upon deleting the List, all associated Tasks will be moved to my Inbox.
+* As a logged in user, I want to be able to delete a Favorite by clicking a button next to its name on the side of my dashboard.
+  * When I see the popup form after clicking the Favorite edit button:
+    * I can click a "Delete" button and be prompted to permanently delete the Favorite I have selected or cancel to abort deleting the Favorite.
+
+
+## Contacts
+
+### Creating Contacts
+
+* As a logged in user, I want to be able to easily add a new Contact within my dashboard.
+  * When I'm on my dashboard page:
+    * I can click an "add" button that shows a form to create a Contact and add it as a Contact on my dashboard.
+
+### Viewing Contacts
+
+* As a logged in user, I want to be able to view all of my Contacts on the side of my dashboard.
+  * When I'm on my dashboard `/list/:id` page:
+    * I can see all of my Contacts and click them to view information about that contact.
+
+### Updating Contacts
+
+* As a logged in user, I want to be able to edit a Contact by clicking a button next to its name on the side of my dashboard.
+  * When I see the popup form after clicking the Contact edit button:
+    * I can change the name, address, phone and URL of the Contact.
+
+### Deleting Contacts
+
+* As a logged in user, I want to be able to delete a Contact by clicking a button next to its name on the side of my dashboard.
+  * When I see the popup form after clicking the Contact edit button:
+    * I can click a "Delete" button and be prompted to permanently delete the Contact I have selected or cancel to abort deleting the Favorite.
 
