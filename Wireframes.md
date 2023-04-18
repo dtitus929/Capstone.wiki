@@ -16,10 +16,11 @@
 ![homedashboard](https://user-images.githubusercontent.com/111056707/232784363-b4376688-55a3-4295-93c2-560b3f1266e9.png)
 
 ## Edit / Delete Task
-![edtdeletetask](https://user-images.githubusercontent.com/111056707/232783394-ee809f59-3618-425f-bc76-612296c728eb.png)
+![edtdeletetask2](https://user-images.githubusercontent.com/111056707/232861995-a12adccd-0d4b-4bdd-93be-99a7a5805a60.png)
 
 ## Add List
 ![addlist](https://user-images.githubusercontent.com/111056707/232783461-c499be72-d35c-44ed-bce7-b3257dc5a1a6.png)
 
 ## Edit / Delete List
-![editdeletelist](https://user-images.githubusercontent.com/111056707/232783623-2bf9b06a-965b-496d-895f-6d7b6567a54d.png)
+![editdeletelist2](https://user-images.githubusercontent.com/111056707/232862036-b13ef075-a254-41a9-9ff4-0116862f9cb6.png)
+
