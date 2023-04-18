@@ -7,10 +7,10 @@
    - Background Color: #d5e3f2
 
 ## Sign-up Page
-![signup](https://user-images.githubusercontent.com/111056707/232783136-5d15a28f-1b15-4106-ae9a-d74e1d1f9004.png)
+![signup](https://user-images.githubusercontent.com/111056707/232789473-87f83341-1edd-4079-bb40-ba443d96c7aa.png)
 
 ## Login Page
-![login](https://user-images.githubusercontent.com/111056707/232783185-c980c277-1cdb-43f0-b895-1a9420740927.png)
+![login](https://user-images.githubusercontent.com/111056707/232789507-457af6ba-d736-4776-b8c8-620af3868cd6.png)
 
 ## Home Dashboard / Add Task
 ![homedashboard](https://user-images.githubusercontent.com/111056707/232784363-b4376688-55a3-4295-93c2-560b3f1266e9.png)
