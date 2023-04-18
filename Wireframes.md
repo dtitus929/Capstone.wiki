@@ -13,14 +13,16 @@
 ![login](https://user-images.githubusercontent.com/111056707/232789507-457af6ba-d736-4776-b8c8-620af3868cd6.png)
 
 ## Home Dashboard / Add Task
-![homedashboard](https://user-images.githubusercontent.com/111056707/232784363-b4376688-55a3-4295-93c2-560b3f1266e9.png)
+![home](https://user-images.githubusercontent.com/111056707/232869203-d8743e52-286e-4ff8-b464-8510353c2ed4.png)
 
 ## Edit / Delete Task
-![edtdeletetask2](https://user-images.githubusercontent.com/111056707/232861995-a12adccd-0d4b-4bdd-93be-99a7a5805a60.png)
+![home-editdelete](https://user-images.githubusercontent.com/111056707/232869236-447c24a4-cafc-414c-b708-d04f1262fa5f.png)
 
 ## Add List
-![addlist](https://user-images.githubusercontent.com/111056707/232783461-c499be72-d35c-44ed-bce7-b3257dc5a1a6.png)
+![addlist2](https://user-images.githubusercontent.com/111056707/232869259-52f1e36d-98ee-4861-8336-6079bbeec365.png)
 
 ## Edit / Delete List
-![editdeletelist2](https://user-images.githubusercontent.com/111056707/232862036-b13ef075-a254-41a9-9ff4-0116862f9cb6.png)
+![editdeletelist2](https://user-images.githubusercontent.com/111056707/232869292-68a45023-8754-4113-b8c6-6698cc7f1b93.png)
 
+## Add/Edit/Delete Favorites - Add/Edit/View/Delete Contacts
+![contactsfavs](https://user-images.githubusercontent.com/111056707/232869546-e323abef-8fed-4403-a6e3-757be8200dcb.png)
