@@ -13,7 +13,7 @@
 ![login](https://user-images.githubusercontent.com/111056707/232783185-c980c277-1cdb-43f0-b895-1a9420740927.png)
 
 ## Home Dashboard / Add Task
-![homedashboard](https://user-images.githubusercontent.com/111056707/232783293-1d384310-edb0-4622-9b62-e45173aa461e.png)
+![homedashboard](https://user-images.githubusercontent.com/111056707/232784363-b4376688-55a3-4295-93c2-560b3f1266e9.png)
 
 ## Edit / Delete Task
 ![edtdeletetask](https://user-images.githubusercontent.com/111056707/232783394-ee809f59-3618-425f-bc76-612296c728eb.png)
