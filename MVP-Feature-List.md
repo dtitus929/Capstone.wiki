@@ -32,7 +32,7 @@ This to-do app, is a website for users to post tasks, prioritize those tasks, ma
 # Bonus Features
 
 ## 6. Search
-* Users can search for tasks by name, date, completed / not completed.
+* Users can search for tasks by name, completed / not completed.
 
 ## 7. Inspirational Quotes
 * Users can choose to see inspirational quotes in their dashboard.
